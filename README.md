@@ -1,2 +1,4 @@
 # laughing-waffle
-my first project
+This is TaskTracker project.
+
+add <taskname> - add a new task
